@@ -1,0 +1,6 @@
+@comp_584_personal_server_HostAddress = http://localhost:5092
+
+GET {{comp_584_personal_server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
